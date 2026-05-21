@@ -1,0 +1,23 @@
+# Defensive: if a downstream consumer ever flips `private: false` in
+# package.json and runs `pnpm pack` / `npm pack`, these paths must not
+# leak into the tarball.
+
+# Scaffold-internal planning artifacts (delete during rename per README)
+docs/
+
+# Test files and config — not part of the runtime surface
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx
+vitest.config.ts
+vitest.setup.ts
+eslint.config.mjs
+
+# Editor settings
+.vscode/
+.editorconfig
+
+# CI / lint caches
+.eslintcache
+coverage/

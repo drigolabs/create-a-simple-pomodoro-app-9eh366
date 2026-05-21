@@ -1,0 +1,57 @@
+{
+  "name": "scaffold-react",
+  "version": "0.0.0",
+  "private": true,
+  "description": "",
+  "type": "module",
+  "engines": {
+    "node": "^22 || >=24"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "dev": "react-router dev",
+    "build": "react-router build",
+    "start": "react-router-serve ./build/server/index.js",
+    "typecheck": "react-router typegen && tsc",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "preinstall": "node -e \"if(!(process.env.npm_config_user_agent||'').startsWith('pnpm')){console.error('\\n\\u001b[31mThis project requires pnpm. Run \\u001b[1mcorepack enable && pnpm install\\u001b[0m\\u001b[31m (or install pnpm: https://pnpm.io/installation). See README Prerequisites.\\u001b[0m\\n');process.exit(1);}\""
+  },
+  "dependencies": {
+    "@react-router/node": "^7.15.1",
+    "@react-router/serve": "^7.15.1",
+    "isbot": "^5.1.40",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-router": "^7.15.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@react-router/dev": "^7.15.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@types/node": "^22.19.19",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.6.0",
+    "jsdom": "^29.1.1",
+    "prettier": "^3.8.3",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.59.4",
+    "vite": "^8.0.14",
+    "vitest": "^4.1.7"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

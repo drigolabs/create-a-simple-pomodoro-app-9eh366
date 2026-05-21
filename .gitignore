@@ -1,0 +1,32 @@
+node_modules/
+.DS_Store
+.env
+.env.local
+.env.*.local
+
+# React Router framework mode
+/.react-router/
+/build/
+
+# Vite
+.vite/
+
+# Test/lint caches
+coverage/
+.eslintcache
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / IDE (committed files in .vscode/ are explicitly tracked below)
+.idea/
+*.swp
+
+# Coding-agent session state (never commit these)
+.claude/settings.local.json
+.cursor/
+.aider*
